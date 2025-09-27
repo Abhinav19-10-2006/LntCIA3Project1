@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Department of Computer Science</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="csscopy.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Alibaba University</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faculty">Faculty</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero text-center bg-light p-5 mt-5">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Department of Computer Science</h1>
+      <p class="lead">Welcome to the Department of Computer Science at our University. Here you will find information about our programs, faculty, and research opportunities.</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container py-5">
+    <h2 class="fw-bold">About Us</h2>
+    <p>Our department is dedicated to advancing the field of computer science through education, research, and community engagement. We offer a variety of undergraduate and graduate programs designed to prepare students for successful careers in technology.</p>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses" class="bg-light py-5">
+    <div class="container">
+      <h2 class="fw-bold">Courses Offered</h2>
+      <ul class="list-group">
+        <li class="list-group-item">Computer Science and Engineering</li>
+        <li class="list-group-item">Computer Science and Information Technology</li>
+        <li class="list-group-item">Computer Science and Engineering with IOT</li>
+        <li class="list-group-item">Computer Science and Engineering with AI and ML</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Faculty -->
+  <section id="faculty" class="container py-5">
+    <h2 class="fw-bold">Faculty</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <img src="ronaldo.jpg" class="card-img-top" alt="Faculty 1">
+          <div class="card-body text-center">
+            <h3 class="card-title">Dr. Cristiano Ronaldo</h3>
+            <p class="card-text">Professor & Head of Department</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 mt-4 mt-md-0">
+        <div class="card shadow-sm">
+          <img src="messi.jpg" class="card-img-top" alt="Faculty 2">
+          <div class="card-body text-center">
+            <h3 class="card-title">Dr. Lionel Messi</h3>
+            <p class="card-text">Associate Professor</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-light py-5">
+    <div class="container">
+      <h2 class="fw-bold">Contact Us</h2>
+      <form id="contactForm">
+        <div class="mb-3">
+          <label for="name" class="form-label">Name:</label>
+          <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email:</label>
+          <input type="email" id="email" class="form-control" placeholder="Your Email" required>
+        </div>
+        <div class="mb-3">
+          <label for="message" class="form-label">Message:</label>
+          <textarea id="message" class="form-control" rows="4" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center bg-dark text-white py-3">
+    <p>&copy; 2025 Alibaba University | All Rights Reserved</p>
+  </footer>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JS -->
+  <script>
+    // Smooth scrolling
+    $('a.nav-link').on('click', function(e) {
+      if (this.hash !== "") {
+        e.preventDefault();
+        const target = this.hash;
+        $('html, body').animate({
+          scrollTop: $(target).offset().top - 70
+        }, 800);
+      }
+    });
+
+    // Contact form submission alert
+    $('#contactForm').on('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you, ' + $('#name').val() + '! Your message has been sent.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
